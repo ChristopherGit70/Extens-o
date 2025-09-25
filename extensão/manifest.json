@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Bloqueador Tóxico",
+  "version": "1.1",
+  "description": "Bloqueia sites e xinga você quando tenta acessá-los.",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "*://*.facebook.com/*",
+    "*://*.tiktok.com/*",
+    "*://*.instagram.com/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "ruleset_1",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
